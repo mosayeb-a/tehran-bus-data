@@ -50,7 +50,7 @@ def display_line(line_number):
         print(f"\nfrom {origin} to {dest} ({len(forward)} stations)")
         print("-" * 50)
         for i, station in enumerate(forward, 1):
-            print(f"  {i:2d}. {station['name']}")
+            print(f"  {i:2d}. {station['name']} ({station['code']})")
         print("-" * 50)
 
     if reverse:
@@ -59,7 +59,7 @@ def display_line(line_number):
         print(f"\nfrom {origin} to {dest} ({len(reverse)} stations)")
         print("-" * 50)
         for i, station in enumerate(reverse, 1):
-            print(f"  {i:2d}. {station['name']}")
+            print(f"  {i:2d}. {station['name']} ({station['code']})")
         print("-" * 50)
 
 
